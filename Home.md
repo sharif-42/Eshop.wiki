@@ -12,7 +12,7 @@ pytest-sugar==0.9.6                         # https://github.com/Teemu/pytest-su
 pytest-ordering==0.6                        # https://github.com/ftobia/pytest-ordering
 tox==4.4.11                                 # https://github.com/tox-dev/tox
 ```
-2. Create a tests file in the project directory and pest the 
+2. Create a tests file named `tests.py` in the project directory and pest the 
 ```
 from Eshop.settings import *
 
@@ -22,6 +22,19 @@ CACHES = {
         "LOCATION": "",
     }
 }
+```
+3. Create a .ini file named `pytest.ini` in the root directory and pest the followings
+```
+[pytest]
+DJANGO_SETTINGS_MODULE=Eshop.tests
+
+# addopts = -p no:warnings
+addopts = -p no:warnings --reuse-db
+
+python_files = tests.py test_*.py *_tests.py *_test
+;filterwarnings =
+;    ignore:.*U.*mode is deprecated:DeprecationWarning
+
 ```
 
 
