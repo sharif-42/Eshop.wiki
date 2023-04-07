@@ -36,5 +36,6 @@ python_files = tests.py test_*.py *_tests.py *_test
 ;    ignore:.*U.*mode is deprecated:DeprecationWarning
 
 ```
-
+4. Create test file in any app and write test case on it. Note: the file/test case should starts with `test`.
+5. And run `pytest` 
 
