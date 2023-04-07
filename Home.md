@@ -1,6 +1,7 @@
 # Integrate Pytest
+Follow the following instructions
 
-Install the following requirements
+1. Install the following requirements
 
 ```
 pytest==7.2.2                               # https://github.com/pytest-dev/pytest
@@ -11,4 +12,16 @@ pytest-sugar==0.9.6                         # https://github.com/Teemu/pytest-su
 pytest-ordering==0.6                        # https://github.com/ftobia/pytest-ordering
 tox==4.4.11                                 # https://github.com/tox-dev/tox
 ```
-# Pytest
+2. Create a tests file in the project directory and pest the 
+```
+from Eshop.settings import *
+
+CACHES = {
+    "default": {
+        "BACKEND": "django.core.cache.backends.locmem.LocMemCache",
+        "LOCATION": "",
+    }
+}
+```
+
+
